@@ -76,9 +76,9 @@
   },
   "types": "./dist/index.d.ts",
   "devDependencies": {
-    "@playwright/test": "1.64.0",
-    "@types/node": "24.19.1",
-    "typescript": "7.0.2"
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2"
   },
   "packageManager": "npm@11.19.0"
 }
